@@ -18,9 +18,11 @@ Zudem erhält jedes Fragment einen Quelleneintrag im Appendix der Arbeit. Dieser
 Für die Verknüpfung einzelner Dokumente zu übergreifenden Narrativen wird ein elfstelliges Verweissystem verwendet. Dieses verortet ein Fragment innerhalb der physischen Publikation anhand folgender Parameter: **Position (←), Sequenz (A), Seitenzahl (8) und Medium (A.Bild.Text)** 
 Darüber hinaus wird der Titel des Fragments in Vollschreibweise oder Kurzform bei Textdokument, beziehungsweise eine Bildbeschreibung als Zusatz angegeben. Dieser soll neben dem thematischen Vorgriff aber vor allem eine vereinfachte Quellensuche ermöglichen und sollte daher (soweit gegeben) möglichst aussagekräftige Metainformationen wie Autor, Veröffentlichungsdatum, Ort o.Ä. vorweisen.
 
-### 4. Branches/Forks
+### 4. Forking
+Wird die vorliegende Sammlung geforked, so wird eine identische Kopie des Repositories in dem Namespace des jeweiligen Benutzers erstellt. Dieses steht in keiner Abhängigkeit zu dem Original Repository, welche eine gelöste Bearbeitung und Erstellung einer eigenen "privaten" Sammlung ermöglicht. Beide Repositories können allerdings über eine Pull-Request an den Autor zusammengefasst und gemerged werden. Somit steht dem Autor eine redaktionelle und kuratorische Rolle zu, die ebenfalls über den Gehalt externer Inhalte waltet. Aus dem Zusammenführen mehrerer Archive unter Berücksichtigung der zuvor beschriebenen Standards eröffnet sich das Potenzial einer sich immer wandelnden und wachsenden Sammlung obsoleter popkultureller Inhalte der Internet-/Erinnerungskultur. 
 
 ### 5. Release Model
+
 
 ### 6. Physische Komponente
 
