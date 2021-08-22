@@ -1,0 +1,1 @@
+[Einleitung](https://github.com/yyyymmdd-org/es-ist-alles-eitel/wiki/Wiki#einleitung)
