@@ -4,4 +4,3 @@
 1. [Forking](https://github.com/yyyymmdd-org/es-ist-alles-eitel/wiki/Wiki#4-forking)
 1. [Release Model](https://github.com/yyyymmdd-org/es-ist-alles-eitel/wiki/Wiki#5-release-model)
 1. [Physische Komponente](https://github.com/yyyymmdd-org/es-ist-alles-eitel/wiki/Wiki#6-physische-komponente)
-1. [Kontakt/Impressum](https://github.com/yyyymmdd-org/es-ist-alles-eitel/wiki/Wiki#7-kontaktimpressum)
