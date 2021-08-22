@@ -1,13 +1,7 @@
-[Einleitung](https://github.com/yyyymmdd-org/es-ist-alles-eitel/wiki/Wiki#einleitung)&nbsp;
-&nbsp;
-[Modellaufbau](https://github.com/yyyymmdd-org/es-ist-alles-eitel/wiki/Wiki#modellaufbau)&nbsp;
-&nbsp;
-[Verweissystem](https://github.com/yyyymmdd-org/es-ist-alles-eitel/wiki/Wiki#verweissystem)&nbsp;
-&nbsp;
-[Branches/Forks](https://github.com/yyyymmdd-org/es-ist-alles-eitel/wiki/Wiki#branchesforks)&nbsp;
-&nbsp;
-[Release Model](https://github.com/yyyymmdd-org/es-ist-alles-eitel/wiki/Wiki#release-model)&nbsp;
-&nbsp;
-[Physische Komponente](https://github.com/yyyymmdd-org/es-ist-alles-eitel/wiki/Wiki#physische-komponente)&nbsp;
-&nbsp;
-[Kontakt/Impressum](https://github.com/yyyymmdd-org/es-ist-alles-eitel/wiki/Wiki#kontaktimpressum)
+1. [Einleitung](https://github.com/yyyymmdd-org/es-ist-alles-eitel/wiki/Wiki#einleitung)
+1. [Modellaufbau](https://github.com/yyyymmdd-org/es-ist-alles-eitel/wiki/Wiki#modellaufbau)
+1. [Verweissystem](https://github.com/yyyymmdd-org/es-ist-alles-eitel/wiki/Wiki#verweissystem)
+1. [Branches/Forks](https://github.com/yyyymmdd-org/es-ist-alles-eitel/wiki/Wiki#branchesforks)
+1. [Release Model](https://github.com/yyyymmdd-org/es-ist-alles-eitel/wiki/Wiki#release-model)
+1. [Physische Komponente](https://github.com/yyyymmdd-org/es-ist-alles-eitel/wiki/Wiki#physische-komponente)
+1. [Kontakt/Impressum](https://github.com/yyyymmdd-org/es-ist-alles-eitel/wiki/Wiki#kontaktimpressum)
