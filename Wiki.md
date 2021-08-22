@@ -22,8 +22,8 @@ Darüber hinaus wird der Titel des Fragments in Vollschreibweise oder Kurzform b
 Wird die vorliegende Sammlung geforked, so wird eine identische Kopie des Repositories in dem Namespace des jeweiligen Benutzers erstellt. Dieses steht in keiner Abhängigkeit zu dem Original Repository, welche eine gelöste Bearbeitung und Erstellung einer eigenen "privaten" Sammlung ermöglicht. Beide Repositories können allerdings über eine Pull-Request an den Autor zusammengefasst und gemerged werden. Somit steht dem Autor eine redaktionelle und kuratorische Rolle zu, die ebenfalls über den Gehalt externer Inhalte waltet. Aus dem Zusammenführen mehrerer Archive unter Berücksichtigung der zuvor beschriebenen Standards eröffnet sich das Potenzial einer sich immer wandelnden und wachsenden Sammlung obsoleter popkultureller Inhalte der Internet-/Erinnerungskultur. 
 
 ### 5. Release Model
-
+Neben der Funktion als Versionierungssystem bietet GitHub die Möglichkeit bestimmte Momentaufnahmen des Repositories als Release zu archivieren. So können größere Veränderungen des Systems oder der Inhalte zeitlich fixiert und somit vergleichbar gemacht werden. Die Releaseversion des Repositories ist zudem verknüpft mit dem Publizieren einer Kleinauflage physischer Kopien der Dokumente.
 
 ### 6. Physische Komponente
+Als physisches Archival und haptisches Zeitdokument wird zusätzlich zur Erstellung eines Releases eine neue Auflagenummer der Arbeit publiziert. Diese kann je nach Auflagenhöhe, Thematischem Schwerpunkt und Umfang in ihrer Umsetzung schwanken, sodass sich diese von Auflage zu Auflage auch in ihrer Materialität unterscheiden. Über einen automatisierten Workflow soll aus den Markdown Dateien des Repositories möglichst ohne menschlichen Eingriff eine Kopie der Inhalte im PDF-Format erstellt werden. Die händische Nachbearbeitung und Lektorierung der Inhalte bietet jedoch die Möglichkeit das Layout jedes Einzelfragments auf dessen Lesbarkeit zu überprüfen und ggf. anzupassen.
 
-### 7. Kontakt/Impressum
